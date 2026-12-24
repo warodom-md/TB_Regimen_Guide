@@ -109,3 +109,23 @@ html.theme-fade, html.theme-fade *, html.theme-fade *::before, html.theme-fade *
 @keyframes fb-open { from { max-height: 0; opacity: 0; } to { max-height: var(--fbh, 70vh); opacity: 1; } }
 .fb-opening { overflow: hidden !important; animation: fb-open .28s ease both; }
 @media (prefers-reduced-motion: reduce) { .fb-opening { animation: none; } }
+
+/* Phones: larger text and buttons, for reading at the bedside */
+@media screen and (max-width: 639px) {
+  :where(body *).text-\[10px\] { font-size: 12px; }
+  :where(body *).text-\[11px\],
+  :where(body *).text-xs { font-size: 13px; }
+  /* the guide tiles: their names must fit a third of the screen */
+  [data-guide-buttons] button { min-height: 52px; }
+  div:has(> [data-sort]) { height: 44px; }
+  [data-search-open] { width: 40px; }
+  [data-sort] select, [data-filters-toggle] { font-size: 12px !important; }
+  [data-list-select] + div { padding-right: 3rem; }
+  /* Select and Details, on cards, list rows and the table */
+  button.uppercase.tracking-wider, td > button.w-7 { min-width: 40px; min-height: 40px; }
+  /* filter chips: the button grows with its box */
+  [data-filter-bar] button { height: 34px; }
+  [data-active-filters] button, [data-legend-btn] { min-height: 34px; }
+}
+/* 320 px: room for the tab names */
+@media screen and (max-width: 359px) { button .truncate, button.truncate { font-size: 11px !important; } }
