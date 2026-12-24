@@ -167,6 +167,19 @@ const DonateButton = ({ isTh = false, className = '' }) => {
 
 const changelogData = [
   {
+    version: "1.3.5",
+    date: "December 24, 2026",
+    dateTh: "24 ธันวาคม 2569",
+    features: [
+      "Phones: larger text and buttons, as in the Bronchodilator Guide.",
+      "The version number is now at the bottom of the page, as on the MED Library home page. Tap it to open this update log."
+    ],
+    featuresTh: [
+      "บนโทรศัพท์: ตัวอักษรและปุ่มใหญ่ขึ้น เหมือน Bronchodilator Guide",
+      "เลขเวอร์ชันย้ายไปอยู่ด้านล่างของหน้า เหมือนหน้าแรกของ MED Library แตะเพื่อเปิดประวัติการอัปเดตนี้"
+    ]
+  },
+  {
     version: "1.3.4",
     date: "December 13, 2026",
     dateTh: "13 ธันวาคม 2569",
