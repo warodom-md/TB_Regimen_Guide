@@ -166,7 +166,8 @@ const DonateButton = ({ isTh = false, className = '' }) => {
 // </donate>
 
 const changelogData = [
-  {
+  {version:"1.3.6",date:"January 1, 2027",dateTh:"1 มกราคม 2570",features:["The title header now has a soft colour for the app’s topic."],featuresTh:["หัวข้อแอปมีพื้นสีอ่อนตามหมวดของแอปแล้ว"]},
+{
     version: "1.3.5",
     date: "December 24, 2026",
     dateTh: "24 ธันวาคม 2569",
